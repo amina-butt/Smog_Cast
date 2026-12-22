@@ -1,0 +1,13 @@
+﻿Tier M, 3 runs:
+
+n=480 M=4 T_total=60.293 s prob_sum=468429
+
+
+
+n=480 M=4 T_total=53.866 s prob_sum=468429
+
+
+
+n=480 M=4 T_total=58.151 s prob_sum=468429
+
+

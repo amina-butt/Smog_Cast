@@ -1,0 +1,21 @@
+﻿Tier S, 5 runs:
+
+n=120 M=32 T_total=16.056 s prob_sum=212270
+
+
+
+n=120 M=32 T_total=18.415 s prob_sum=212270
+
+
+
+n=120 M=32 T_total=17.207 s prob_sum=212270
+
+
+
+n=120 M=32 T_total=15.715 s prob_sum=212270
+
+
+
+n=120 M=32 T_total=19.059 s prob_sum=212270
+
+
